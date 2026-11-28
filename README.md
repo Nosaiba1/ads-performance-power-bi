@@ -1,5 +1,8 @@
 # Cross-Platform Digital Ads Performance & Funnel Efficiency (2024)
 
+![Performance Overview](images/dashboard-page-1.png)
+![Funnel & Efficiency](images/dashboard-page-2.png)
+
 A Power BI analysis of **$11.11M in ad spend** and **$54.18M in revenue** across **Google Ads, Meta Ads and TikTok Ads** in 2024. The goal: compare platforms on return on ad spend (ROAS), locate where the click-to-conversion funnel differs, and recommend how to reallocate budget.
 
 ---
